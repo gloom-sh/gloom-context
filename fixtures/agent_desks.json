@@ -1,0 +1,61 @@
+{
+ "ok": true,
+ "intraday": {
+  "ok": true,
+  "state": "armed",
+  "strategies": [
+   {
+    "name": "RSI Cross",
+    "armed": true,
+    "symbols": "SPY",
+    "timeframe": null
+   },
+   {
+    "name": "MACD Momentum",
+    "armed": false,
+    "symbols": null,
+    "timeframe": null
+   },
+   {
+    "name": "AHMA Trend Confluence",
+    "armed": false,
+    "symbols": null,
+    "timeframe": null
+   }
+  ]
+ },
+ "swing": {
+  "ok": true,
+  "desk_on": true,
+  "strategies": [
+   {
+    "id": "1c3465626ae8",
+    "name": "RSI-2 Mean Reversion",
+    "armed": true,
+    "kind": "Mean Reversion",
+    "universe": 55,
+    "updated": "2026-10-06T17:02:20"
+   }
+  ]
+ },
+ "lanes": {
+  "ok": true,
+  "lanes": {
+   "directional": {
+    "on": true,
+    "on_your_plan": true
+   },
+   "swing": {
+    "on": true,
+    "on_your_plan": true
+   }
+  }
+ },
+ "real_money": {
+  "ok": true,
+  "available": false,
+  "arms": [],
+  "note": "Real money is off on Context, so every desk runs on paper."
+ },
+ "note": "Read only. Arming and disarming happen in Context, by you."
+}

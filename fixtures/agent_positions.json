@@ -1,0 +1,24 @@
+{
+ "ok": true,
+ "intraday_sim": {
+  "ok": true,
+  "open": [],
+  "note": "No intraday desk is running for this account."
+ },
+ "swing_sim": {
+  "ok": true,
+  "open": []
+ },
+ "broker": {
+  "ok": true,
+  "connected": true,
+  "positions": [
+   {
+    "symbol": "SPY",
+    "qty": "10",
+    "side": "long"
+   }
+  ],
+  "orders": []
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "floor": {
+  "trades": 100,
+  "sessions": 20
+ },
+ "intraday": {
+  "ok": true,
+  "records": [
+   {
+    "trades": 10,
+    "sessions": 5,
+    "reportable": false,
+    "floor": {
+     "trades": 100,
+     "sessions": 20
+    },
+    "first": "2026-10-01",
+    "last": "2026-10-07",
+    "engine_revs": [],
+    "mixed_engine": false,
+    "pnl_basis": "gross",
+    "lane": "intraday",
+    "version": "68ba28aaf460c809",
+    "strategy": [
+     "RSI Cross"
+    ],
+    "label": "THIN SAMPLE"
+   }
+  ]
+ },
+ "swing": {
+  "ok": true,
+  "records": []
+ },
+ "note": "Your own paper desks' closed trades, grouped by strategy version. Win rate and profit factor appear only once a version reaches the floor; below it the record is a THIN SAMPLE."
+}

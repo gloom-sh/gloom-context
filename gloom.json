@@ -1,0 +1,56 @@
+{
+  "id": "context",
+  "name": "Context",
+  "icon": "icon.svg",
+  "tagline": "Open a ticker on Context's charts, and follow Context's forward tests and your own desks",
+  "description": "Type CX NVDA (or press Ctrl+Shift+X in a pane) to chart a US stock or ETF on tradeincontext.com; Open in Context is also in the command bar Actions and the watchlist right-click menu. CTX shows Context's four house strategies traded forward since their start dates, each with its sample size: a record below its floor is marked THIN SAMPLE and shows no win rate. CXR reads the market regime from sector strength and flags an unusual SPY move. CXA shows your own Context desks, forward records and positions once you connect a read-only token, and CIR draws your armed intraday strategy live with Context's Circuit (both need a Context account and the desktop app or terminal). CTX and CXR read public data with no sign-in.",
+  "categories": [
+    "research",
+    "trading"
+  ],
+  "targets": [
+    "tui",
+    "desktop",
+    "web"
+  ],
+  "hosts": [
+    "www.tradeincontext.com"
+  ],
+  "linkHosts": [],
+  "contributes": {
+    "panes": [
+      "context-forward",
+      "context-market",
+      "context-account",
+      "context-circuit"
+    ],
+    "shortcuts": [
+      {
+        "code": "CX",
+        "name": "Open in Context",
+        "description": "Chart a US stock or ETF on Context: CX NVDA, or CX alone for the selected ticker."
+      },
+      {
+        "code": "CTX",
+        "name": "Context Forward Tests",
+        "description": "Context's house strategies traded forward, with each record's sample size."
+      },
+      {
+        "code": "CXR",
+        "name": "Context Market Read",
+        "description": "Context's market regime from 15-minute sector strength, and how unusual SPY's last 2-minute move was."
+      },
+      {
+        "code": "CXA",
+        "name": "Context: My Desks",
+        "description": "Your own Context account (armed strategies, forward records, positions), with a read-only token you connect once and can revoke on Context."
+      },
+      {
+        "code": "CIR",
+        "name": "Context: Circuit",
+        "description": "Your armed intraday strategy drawn live by Context's Circuit, with today's replay. Desktop app; uses the CXA connection."
+      }
+    ]
+  },
+  "minGloom": "0.20.0"
+}

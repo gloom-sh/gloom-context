@@ -1,0 +1,22 @@
+{
+ "ok": true,
+ "email": "member@example.com",
+ "handle": "member",
+ "plan": {
+  "tier": "pro",
+  "label": "Pro"
+ },
+ "is_owner": false,
+ "can": [
+  "read your desks",
+  "read your forward records",
+  "read your recent signals",
+  "read your positions and orders"
+ ],
+ "cannot": [
+  "arm or disarm",
+  "place, change or cancel orders",
+  "change settings",
+  "see your password or broker keys"
+ ]
+}

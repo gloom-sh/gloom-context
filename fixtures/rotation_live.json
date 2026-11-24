@@ -1,0 +1,106 @@
+{
+ "ok": true,
+ "spy_price": 730.88,
+ "spy_change": -0.345,
+ "regime": "NEUTRAL",
+ "sectors": [
+  {
+   "symbol": "XLK",
+   "name": "Technology",
+   "price": 164.35,
+   "change_session": -0.152,
+   "change_15m": 0.397,
+   "rel_strength": 0.193,
+   "rel_15m": 0.389
+  },
+  {
+   "symbol": "XLU",
+   "name": "Utilities",
+   "price": 43.52,
+   "change_session": 0.285,
+   "change_15m": -0.014,
+   "rel_strength": 0.63,
+   "rel_15m": -0.022
+  },
+  {
+   "symbol": "XLE",
+   "name": "Energy",
+   "price": 61.32,
+   "change_session": -3.185,
+   "change_15m": -0.065,
+   "rel_strength": -2.84,
+   "rel_15m": -0.073
+  },
+  {
+   "symbol": "XLP",
+   "name": "Cons. Staples",
+   "price": 91.37,
+   "change_session": 0.059,
+   "change_15m": -0.09,
+   "rel_strength": 0.404,
+   "rel_15m": -0.098
+  },
+  {
+   "symbol": "XLV",
+   "name": "Health Care",
+   "price": 181.37,
+   "change_session": -1.812,
+   "change_15m": -0.094,
+   "rel_strength": -1.467,
+   "rel_15m": -0.102
+  },
+  {
+   "symbol": "XLC",
+   "name": "Communication",
+   "price": 105.65,
+   "change_session": 0.409,
+   "change_15m": -0.095,
+   "rel_strength": 0.754,
+   "rel_15m": -0.103
+  },
+  {
+   "symbol": "SMH",
+   "name": "Semiconductors",
+   "price": 459.76,
+   "change_session": -1.928,
+   "change_15m": -0.096,
+   "rel_strength": -1.583,
+   "rel_15m": -0.104
+  },
+  {
+   "symbol": "XLF",
+   "name": "Financials",
+   "price": 56.4,
+   "change_session": -1.209,
+   "change_15m": -0.106,
+   "rel_strength": -0.864,
+   "rel_15m": -0.114
+  },
+  {
+   "symbol": "XLI",
+   "name": "Industrials",
+   "price": 164.66,
+   "change_session": -0.061,
+   "change_15m": -0.164,
+   "rel_strength": 0.284,
+   "rel_15m": -0.172
+  },
+  {
+   "symbol": "XLY",
+   "name": "Cons. Discretionary",
+   "price": 119.22,
+   "change_session": 1.553,
+   "change_15m": -0.194,
+   "rel_strength": 1.898,
+   "rel_15m": -0.202
+  }
+ ],
+ "flowing_in": [
+  "Technology"
+ ],
+ "flowing_out": [
+  "Industrials",
+  "Cons. Discretionary"
+ ],
+ "timestamp": "2026-11-18T16:38:11.581264"
+}
